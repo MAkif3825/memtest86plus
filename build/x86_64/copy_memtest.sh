@@ -1,0 +1,1 @@
+sudo dd if=memtest.iso of=/dev/sdb status=progress && syn
